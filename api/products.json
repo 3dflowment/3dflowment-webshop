@@ -288,16 +288,21 @@
       "subcategory": "Könyvtámaszok, Booknook"
     },
     {
-      "allow_comment": false,
-      "title": "Virág mintájú könvszámláló",
-      "category": "Könyves kiegészítők",
+      "alt_text": "Fekete-fehér, 3D nyomtatott virágos könyvszámláló „Books Read This Year” felirattal és cserélhető számokkal, könyvek és vörös rózsák között",
       "price": 4000,
-      "image": "/images/uploads/20260308_111310.jpg",
+      "allow_comment": true,
+      "url": "viragos-konyvszamlalo-book-tracker",
+      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. \n\nKérlek a megjegyzésbe írd bele, hogy milyen színkombinációkkal szeretnéd kérni, ha az általad megadott szín esetleg nem elérhető, felevszem veled a kapcsolatot és megbeszéljük a részleteket.",
       "gallery": [
         "/images/uploads/304898e0-f28d-11f0-967a-c3e642c19861.jpg"
       ],
+      "seo_desc": "Kövesd nyomon az idei olvasmányaidat stílusosan! Elegáns, fekete-fehér 3D nyomtatott virágos könyvszámláló (book tracker) cserélhető számokkal.",
+      "seo_title": "Title)\tVirágos Könyvszámláló (Book Tracker) – 3D Nyomtatott",
+      "title": "Virág mintájú könyvszámláló",
+      "image": "/images/uploads/20260308_111310.jpg",
+      "category": "Könyves kiegészítők",
       "options": "magyar felirat, angol felirat",
-      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. \n\nKérlek a megjegyzésbe írd bele, hogy milyen színkombinációkkal szeretnéd kérni, ha az általad megadott szín esetleg nem elérhető, felevszem veled a kapcsolatot és megbeszéljük a részleteket."
+      "subcategory": "Könyvszámláló"
     },
     {
       "allow_comment": false,
@@ -305,15 +310,34 @@
       "title": "Könyves polc könyvszámláló",
       "category": "Könyves kiegészítők",
       "price": 4500,
-      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. "
+      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. ",
+      "subcategory": "Könyvszámláló"
     },
     {
-      "allow_comment": false,
-      "image": "/images/uploads/sign-1.jpeg",
+      "alt_text": "Fekete-arany, Art Deco stílusú 3D nyomtatott retro könyvszámláló „Books Read” felirattal és akasztható számokkal egy könyvespolcon",
+      "price": 5000,
+      "allow_comment": true,
+      "url": "retro-art-deco-konyvszamlalo-book-tracker",
+      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. \n\nHa más színkombinációt szeretnél, kérlek jelezd a megjegyzésbe.",
+      "seo_desc": "Kövesd az olvasmányaidat stílusosan! Elegáns, fekete-arany 3D nyomtatott retro / Art Deco könyvszámláló (book tracker) cserélhető számokkal.",
+      "seo_title": "Retro Art Deco Könyvszámláló (Book Tracker) – Fekete-Arany",
       "title": "Retro stílusú könyvszámláló",
+      "image": "/images/uploads/sign-1.jpeg",
       "category": "Könyves kiegészítők",
+      "subcategory": "Könyvszámláló"
+    },
+    {
+      "alt_text": "Fehér alapon lilás-kékes, díszes keretű 3D nyomtatott fantasy könyvszámláló „Books Read” felirattal és cserélhető, kristály alakú számokkal, könyvek és vörös rózsák között",
       "price": 4000,
-      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. "
+      "allow_comment": true,
+      "url": "fantasy-konyvszamlalo-book-tracker",
+      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. \n\nMás színkombinációkért kérlek írj a megjegyzésbe és felveszem veled a kapcsolatot ennek az egyeztetése érdekében.",
+      "seo_desc": "Kövesd nyomon az olvasmányaidat stílusosan! 3D nyomtatott, kristályos fantasy könyvszámláló (book tracker) cserélhető számokkal könyvmolyoknak.",
+      "seo_title": "Fantasy Könyvszámláló (Book Tracker) – 3D Nyomtatott",
+      "title": "Fantasy könyvszámláló",
+      "image": "/images/uploads/kik-vagyunk-mi-3-.png",
+      "category": "Könyves kiegészítők",
+      "subcategory": "Könyvszámláló"
     }
   ]
 }
