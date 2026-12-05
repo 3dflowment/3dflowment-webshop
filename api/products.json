@@ -286,6 +286,34 @@
       "image": "/images/uploads/tog-üvegtrón-inspirálta-világító-boltíves-booknook-–-észak-ura-és-terrasen.png",
       "category": "Könyves kiegészítők",
       "subcategory": "Könyvtámaszok, Booknook"
+    },
+    {
+      "allow_comment": false,
+      "title": "Virág mintájú könvszámláló",
+      "category": "Könyves kiegészítők",
+      "price": 4000,
+      "image": "/images/uploads/20260308_111310.jpg",
+      "gallery": [
+        "/images/uploads/304898e0-f28d-11f0-967a-c3e642c19861.jpg"
+      ],
+      "options": "magyar felirat, angol felirat",
+      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. \n\nKérlek a megjegyzésbe írd bele, hogy milyen színkombinációkkal szeretnéd kérni, ha az általad megadott szín esetleg nem elérhető, felevszem veled a kapcsolatot és megbeszéljük a részleteket."
+    },
+    {
+      "allow_comment": false,
+      "image": "/images/uploads/booksreadcounter.jpeg",
+      "title": "Könyves polc könyvszámláló",
+      "category": "Könyves kiegészítők",
+      "price": 4500,
+      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. "
+    },
+    {
+      "allow_comment": false,
+      "image": "/images/uploads/sign-1.jpeg",
+      "title": "Retro stílusú könyvszámláló",
+      "category": "Könyves kiegészítők",
+      "price": 4000,
+      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. "
     }
   ]
 }
