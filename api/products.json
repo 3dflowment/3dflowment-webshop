@@ -305,12 +305,16 @@
       "subcategory": "Könyvszámláló"
     },
     {
-      "allow_comment": false,
-      "image": "/images/uploads/booksreadcounter.jpeg",
-      "title": "Könyves polc könyvszámláló",
-      "category": "Könyves kiegészítők",
+      "alt_text": "Bézs és pasztell lila, íves tetejű 3D nyomtatott mini könyvespolc alakú könyvszámláló „Books Read” felirattal, forgatható számkockákkal, apró könyvekkel, lámpával és kihúzható fiókkal",
       "price": 4500,
+      "allow_comment": false,
+      "url": "konyvespolc-alaku-fiokos-konyvszamlalo",
       "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. ",
+      "seo_desc": "Kövesd az olvasmányaidat ezzel az aranyos, fiókos, mini könyvespolc alakú 3D nyomtatott könyvszámlálóval! Forgatható kockákkal és kiegészítőkkel.",
+      "seo_title": "Könyvespolc Könyvszámláló Fiókkal – 3D Book Tracker",
+      "title": "Könyves polc könyvszámláló",
+      "image": "/images/uploads/booksreadcounter.jpeg",
+      "category": "Könyves kiegészítők",
       "subcategory": "Könyvszámláló"
     },
     {
@@ -336,6 +340,19 @@
       "seo_title": "Fantasy Könyvszámláló (Book Tracker) – 3D Nyomtatott",
       "title": "Fantasy könyvszámláló",
       "image": "/images/uploads/kik-vagyunk-mi-3-.png",
+      "category": "Könyves kiegészítők",
+      "subcategory": "Könyvszámláló"
+    },
+    {
+      "alt_text": "Sötétlila és fehér, talpas 3D nyomtatott könyvszámláló „Books Read This Year” felirattal, cserepes virágokkal és akasztható számokkal könyvek előtt a polcon",
+      "price": 4000,
+      "allow_comment": true,
+      "url": "cserepes-viragos-talpas-konyvszamlalo",
+      "desc": "Egy könyvmolynak nincs is jobb ajándék egy könyvszámlálónál, amit minden évben újra és újra tud majd használni. \n\nha más színkombinációban szeretnéd, kérlek jelezd a megjegyzésben.",
+      "seo_desc": "Kövesd nyomon az idei olvasmányaidat! 3D nyomtatott, talpas cserepes virágos könyvszámláló (book tracker) akasztható számokkal könyvmolyoknak.",
+      "seo_title": "Cserepes Virágos Talpas Könyvszámláló – 3D Book Tracker",
+      "title": "Virágos könyvszámláló",
+      "image": "/images/uploads/img_5512.png",
       "category": "Könyves kiegészítők",
       "subcategory": "Könyvszámláló"
     }
